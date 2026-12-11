@@ -1,0 +1,3 @@
+-- Online Student Attendance System
+-- PostgreSQL schema for Supabase.
+-- The converted database schema will be added here.
