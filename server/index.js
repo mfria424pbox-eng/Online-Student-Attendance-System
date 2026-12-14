@@ -13,8 +13,14 @@ const pool = new Pool({
 });
 
 app.use(cors());
+app.use(cors({ origin: process.env.CLIENT_URL || true }));
 app.use(express.json());
-
+app.param("id", (req, res, next, id) => {
+    if (!/^[1-9]\d*$/.test(id)) {
+        return res.status(404).json({ error: "Attendance record not found." });
+    }
+    next();
+});
 const allowedStatuses = ["Present", "Late", "Absent", "Excused"];
 
 // Home route
@@ -339,6 +345,7 @@ app.delete("/api/attendance/:id", async (req, res) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
+if (require.main === module) {
+      app.listen(PORT, () => console.log("Server running on port " + PORT));
+}
+module.exports = app;
