@@ -4,7 +4,7 @@
 
 A web-based application designed to manage, monitor, and organize student attendance records efficiently.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-blue?style=for-the-badge&logo=vercel)](https://online-student-attendance-system-zeta.vercel.app/)
+
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/mfria424pbox-eng/Online-Student-Attendance-System)
 
 ---
